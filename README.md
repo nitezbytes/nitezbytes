@@ -8,20 +8,11 @@
   <h1>Hey there, I'm Nitesh Rathod</h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=EF93C4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+to+my+GitHub+profile!;I+build+things+for+the+web;Always+learning%2C+always+creating" alt="Typing animation: Welcome to my GitHub profile, I build things for the web, always learning and creating">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=0000ff&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+to+my+GitHub+profile!;I+build+things+for+the+web;Always+learning%2C+always+creating" alt="Typing animation: Welcome to my GitHub profile, I build things for the web, always learning and creating">
   </a>
 
   <br><br>
 
-  <a href="https://github.com/nitezbytes?tab=followers">
-    <img src="https://img.shields.io/github/followers/nitezbytes?label=Followers&amp;style=for-the-badge&amp;color=EF93C4&amp;labelColor=2d1f28" alt="GitHub followers">
-  </a>
-  <a href="https://github.com/nitezbytes?tab=repositories">
-    <img src="https://img.shields.io/github/stars/nitezbytes?affiliations=OWNER&amp;style=for-the-badge&amp;color=F8BBD0&amp;labelColor=2d1f28" alt="GitHub stars">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=nitezbytes&amp;style=for-the-badge&amp;color=FF69B4&amp;label=Profile+Views" alt="Profile views">
-
-  <br><br>
 </div>
 
 ---
@@ -87,10 +78,7 @@
   <a href="https://www.instagram.com/[instagram-username]">
     <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=2d1f28" alt="Follow on Instagram">
   </a>
-  <a href="https://www.youtube.com/@[youtube-handle]">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-EF93C4?style=for-the-badge&amp;logo=youtube&amp;logoColor=white&amp;labelColor=2d1f28" alt="Subscribe on YouTube">
-  </a>
-  <a href="mailto:[your-email@example.com]">
+  <a href="mailto:nr1670209@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say%20hello-F8BBD0?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=2d1f28" alt="Send an email">
   </a>
 </div>
